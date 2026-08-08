@@ -6,10 +6,22 @@ The python based guided version of the project instructed at
 See the more guided and python based version at [this link](https://github.com/Hanniah-Heart/AsteroidsGo)
 
 ## Functionality at Present:
-Opens a pygame window where the player can fly around a little triangle spaceship until the crash into a circular asteroid.
+Opens a pygame window where the player can fly around a little triangle spaceship and shoot goofy little shots that phase through
+everything. This continues until the player crashes into a circular asteroid.
 Also there's a logger tracking data about the gamestate.
 
 ## Commit History
+### Commit 6: Tickle Blasters!!
+We now can shoot little shots at a severly fast rate. These balls zoom and phase through everything in their path without
+affecting anything. It's amusing to watch. I wouldn't be surprised if one of my friends reverts to this commit just to see it.
+- Added constant SHOT_RADIUS of 5
+- Added constant PLAYER SHOOT SPEED of 500
+- Added shot.py and its class
+- Modified player.py and its class to spawn shots when using the space button
+- Modified main.py to track shots
+- Added newlines to main.py for better readability
+
+
 ### Commit 5: Asteroids and Collisions
 There are now randomly spawning asteroids of 3 different sizes that the player can run into. Running into them is game over.
 - Updated this README.md
