@@ -6,10 +6,19 @@ The python based guided version of the project instructed at
 See the more guided and python based version at [this link](https://github.com/Hanniah-Heart/AsteroidsGo)
 
 ## Functionality at Present:
-Opens a pygame window that you can close. The window has a triangle "spaceship" that in future commits will be a movable object.
-Also I forgot to include last commit that there was a logger tracking data about the gamestate.
+Opens a pygame window that you can close. The window has a triangle "spaceship" that the player can turn and move.
+Also there's a logger tracking data about the gamestate.
 
 ## Commit History
+### Commit 4: Groups and Moving
+We now can move the player thanks to a look of keypress detection. Also, in preparation for further features, all player instances
+are now part of pygame.Group s that are updated or drawn respectively together.
+- Updated this README.md
+- Added turn and forward/backward speeds to constants.py
+- Added movement related methods to the player class
+- Modified main.py to update two pygame.Group 's rather than just the player
+
+
 ### Commit 3: Draw Player
 We're going to hold off on updating the go version every lesson until we get through this course because I clearly need to know
 more about what I'm doing before trying to automatically translate everything from pygame to gen2brain. That said, this commit
