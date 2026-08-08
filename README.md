@@ -6,15 +6,30 @@ The python based guided version of the project instructed at
 See the more guided and python based version at [this link](https://github.com/Hanniah-Heart/AsteroidsGo)
 
 ## Functionality at Present:
-Opens a pygame window that you can close. That's it.
+Opens a pygame window that you can close. The window has a triangle "spaceship" that in future commits will be a movable object.
+Also I forgot to include last commit that there was a logger tracking data about the gamestate.
 
 ## Commit History
+### Commit 3: Draw Player
+We're going to hold off on updating the go version every lesson until we get through this course because I clearly need to know
+more about what I'm doing before trying to automatically translate everything from pygame to gen2brain. That said, this commit
+here on the python version, we've established classes and used them to draw a triangle on the screen that will soon be updated
+to be the player's controllable "spaceship".
+- Updated this README.md
+- Added new constants to constants.py
+- Added circleshape.py to define the basic object of the game
+- Added player.py to define the shape and actions of the player
+- Modified main.py to initialize and continually draw the player
+
+
+
 ### Commit 2: Empty Closable Window
 So ironically this actually makes us par with the go version besides having a logger. Maybe a little be behind. We now create a
 blank black window that can be closed. That's it. Still, this is a step that I have been dying for every time I've started
 programming.
 - Updated this README.md
 - Modified main.py to create a pygame window that closes rather than printing debug lines
+
 
 ### Commit 1: Initial Files
 We're off to a normal start. Right now we're just testing that I can do the basics and get
