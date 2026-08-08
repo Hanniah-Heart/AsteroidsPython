@@ -6,10 +6,16 @@ The python based guided version of the project instructed at
 See the more guided and python based version at [this link](https://github.com/Hanniah-Heart/AsteroidsGo)
 
 ## Functionality at Present:
-Currently in very initial setup. Only prints 3 lines of text that happen to include some constants
-saved to their own file.
+Opens a pygame window that you can close. That's it.
 
 ## Commit History
+### Commit 2: Empty Closable Window
+So ironically this actually makes us par with the go version besides having a logger. Maybe a little be behind. We now create a
+blank black window that can be closed. That's it. Still, this is a step that I have been dying for every time I've started
+programming.
+- Updated this README.md
+- Modified main.py to create a pygame window that closes rather than printing debug lines
+
 ### Commit 1: Initial Files
 We're off to a normal start. Right now we're just testing that I can do the basics and get
 everything ready. I am a little bit further than the go version with the logger.py file, but that's
