@@ -6,10 +6,21 @@ The python based guided version of the project instructed at
 See the more guided and python based version at [this link](https://github.com/Hanniah-Heart/AsteroidsGo)
 
 ## Functionality at Present:
-Opens a pygame window that you can close. The window has a triangle "spaceship" that the player can turn and move.
+Opens a pygame window where the player can fly around a little triangle spaceship until the crash into a circular asteroid.
 Also there's a logger tracking data about the gamestate.
 
 ## Commit History
+### Commit 5: Asteroids and Collisions
+There are now randomly spawning asteroids of 3 different sizes that the player can run into. Running into them is game over.
+- Updated this README.md
+- Added game_events.jsonl to .gitignore as part of the lesson checks
+- Added a collides with method to the CircleShape class
+- Added more constants
+- Added asteroid.py and asteroidfield.py
+- Added initialization and group of the asteroidfield to main function
+- Added a check every tick for all asteroids to see if they collided with the player and end the game if so
+
+
 ### Commit 4: Groups and Moving
 We now can move the player thanks to a look of keypress detection. Also, in preparation for further features, all player instances
 are now part of pygame.Group s that are updated or drawn respectively together.
