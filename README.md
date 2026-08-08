@@ -6,11 +6,20 @@ The python based guided version of the project instructed at
 See the more guided and python based version at [this link](https://github.com/Hanniah-Heart/AsteroidsGo)
 
 ## Functionality at Present:
-Opens a pygame window where the player can fly around a little triangle spaceship and shoot goofy little shots that phase through
-everything. This continues until the player crashes into a circular asteroid.
-Also there's a logger tracking data about the gamestate.
+Opens a pygame window where the player can fly around a little triangle spaceship and shoot at asteroids unless they crash. The
+shots split large asteroids into medium asteroids into small asteroids and destroy small asteroids. The game crashes and prints
+Game Over if the play crashes into an asteroid. Also there's a logger tracking data about the gamestate for boot.dev.
 
 ## Commit History
+### Commit 7: Boot.Dev Complete
+Now the shots are rate limited, destroy small asteroids, and split large asteroids into smaller faster asteroids.
+- Added a cooldown to player shots
+- Added a split and kill functionality to shots colliding with asteroids
+- Modified asteroid.py to add above functionality
+- Modified main.py to add above functionality
+- Modified player.py to add above functionality
+
+
 ### Commit 6: Tickle Blasters!!
 We now can shoot little shots at a severly fast rate. These balls zoom and phase through everything in their path without
 affecting anything. It's amusing to watch. I wouldn't be surprised if one of my friends reverts to this commit just to see it.
